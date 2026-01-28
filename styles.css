@@ -452,27 +452,6 @@ body {
     margin-top: var(--spacing-sm);
 }
 
-/* ==================== SOCIAL SECTION ==================== */
-.social-section {
-    background-color: var(--color-bg-dark);
-    padding: var(--spacing-xl) 0;
-    border-top: 1px solid var(--color-border);
-    text-align: center;
-}
-
-.social-title {
-    font-family: var(--font-serif);
-    font-size: 1.8rem;
-    font-weight: normal;
-    color: var(--color-cream);
-    margin-bottom: var(--spacing-sm);
-}
-
-.social-text {
-    color: var(--color-text-muted);
-    margin-bottom: var(--spacing-lg);
-}
-
 .social-links {
     display: flex;
     justify-content: center;
